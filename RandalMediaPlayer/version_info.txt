@@ -1,0 +1,14 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(filevers=(1, 0, 0, 0), prodvers=(1, 0, 0, 0)),
+  kids=[
+    StringFileInfo([StringTable('040904B0', [
+      StringStruct('CompanyName', 'CA Randal Rodrigues'),
+      StringStruct('FileDescription', 'Randal Media Player - Developed by CA Randal Rodrigues'),
+      StringStruct('FileVersion', '1.0.0'),
+      StringStruct('InternalName', 'RandalMediaPlayer'),
+      StringStruct('LegalCopyright', 'Developed by CA Randal Rodrigues'),
+      StringStruct('OriginalFilename', 'RandalMediaPlayer.exe'),
+      StringStruct('ProductName', 'Randal Media Player'),
+      StringStruct('ProductVersion', '1.0.0')])]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ])
